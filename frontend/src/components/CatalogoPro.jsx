@@ -54,8 +54,8 @@ import CompetitorPricesDialog from './CompetitorPricesDialog';
 
 const VOLUMES = [1000, 1500, 3000, 5000];
 const DEFAULT_CATEGORIES = ['Pó', 'Gel', 'Goma', 'Softgel', 'Cápsula'];
-const EXPIRY_DATE_TEXT = '30/11/2026';
-const EXPIRY_DATE = new Date(2026, 10, 30);
+const EXPIRY_DATE_TEXT = '31/03/2027';
+const EXPIRY_DATE = new Date(2027, 2, 31);
 const BRAZIL_VBA_NUMERIC_ALIAS_KEYS = [
   'custoMp',
   'custoEmb',
@@ -133,8 +133,8 @@ const CATALOG_CONFIG = {
       freight: 'FOB',
       paymentTerm: 'À vista',
       taxes: [
-        { label: 'PIS e COFINS', value: '9.25%' },
         { label: 'ICMS', value: '12%' },
+        { label: 'CBS', value: '10,5%' },
       ],
       serviceValues: [
         { label: 'Gomas', value: 'Full service Ekobé' },
