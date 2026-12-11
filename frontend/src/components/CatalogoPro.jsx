@@ -189,7 +189,7 @@ const CATALOG_CONFIG = {
     editTitle: 'Editar registro do Catálogo Latam',
     icon: Globe2,
     ptaxLabel: 'PTAX',
-    ptaxValue: 'R$ 4,63',
+    ptaxValue: 'R$ 5,10',
     preserveDatasulCode: false,
     parameters: {
       freight: 'EX WORKS',
