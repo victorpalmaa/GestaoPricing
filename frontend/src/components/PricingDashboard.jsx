@@ -2854,7 +2854,7 @@ const PricingDashboard = ({ user }) => {
                                             </span>
                                           </TooltipTrigger>
                                           <TooltipContent>
-                                            <p>Conversão aplicada com PTAX 4,63</p>
+                                            <p>Conversão aplicada com PTAX {PTAX.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}</p>
                                           </TooltipContent>
                                         </Tooltip>
                                       )}

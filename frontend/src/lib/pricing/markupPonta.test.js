@@ -14,8 +14,8 @@ import {
 
 describe('markupPonta', () => {
   describe('constantes', () => {
-    it('PTAX é 4.63', () => {
-      expect(PTAX).toBe(4.63);
+    it('PTAX é 5.10', () => {
+      expect(PTAX).toBe(5.10);
     });
     it('CANAL_REFERENCIA é "Site próprio"', () => {
       expect(CANAL_REFERENCIA).toBe('Site próprio');
@@ -69,16 +69,16 @@ describe('markupPonta', () => {
       expect(calcularMarkupPonta(150, 30, 'USD', 'USD')).toBeCloseTo(5, 6);
     });
 
-    it('BRL 140 vs USD 4.51 (gross convertido por PTAX 4.63) → ~6,7', () => {
-      const grossEmBRL = 4.51 * 4.63;
-      expect(grossEmBRL).toBeCloseTo(20.8813, 3);
+    it('BRL 140 vs USD 4.51 (gross convertido por PTAX 5.10) → ~6,1', () => {
+      const grossEmBRL = 4.51 * PTAX;
+      expect(grossEmBRL).toBeCloseTo(23.001, 3);
       const r = calcularMarkupPonta(140, 4.51, 'BRL', 'USD');
       expect(r).toBeCloseTo(140 / grossEmBRL, 4);
-      expect(formatarMarkupPonta(r)).toBe('6,7');
+      expect(formatarMarkupPonta(r)).toBe('6,1');
     });
 
     it('USD 30.24 vs BRL 140 (ponta convertida) → ~1', () => {
-      const pontaEmBRL = 30.24 * 4.63;
+      const pontaEmBRL = 30.24 * PTAX;
       const r = calcularMarkupPonta(30.24, 140, 'USD', 'BRL');
       expect(r).toBeCloseTo(pontaEmBRL / 140, 4);
     });
