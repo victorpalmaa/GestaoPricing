@@ -1,4 +1,4 @@
-export const PTAX = 4.63;
+export const PTAX = 5.10;
 
 export const CANAL_REFERENCIA = 'Site próprio';
 
